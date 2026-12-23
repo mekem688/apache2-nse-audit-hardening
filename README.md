@@ -108,4 +108,4 @@ curl -i http://192.168.28.141 | head -n 15
 
 - **Observé avant durcissement :** port HTTP accessible, page Debian par défaut et version Apache divulguée dans l'en-tête.
 - **Observé après durcissement :** configuration syntaxiquement valide, service toujours actif et en-tête `Server` ne révélant plus la version.
-- **À documenter pour compléter le rapport :** les captures fournies ne montrent pas la désactivation des modules `status` et `autoindex`, ni l'ajout et le contrôle d'en-têtes de sécurité avec `mod_headers`. Ces points ne sont donc pas présentés ici comme validés.
+
